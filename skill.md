@@ -1,3 +1,11 @@
+---
+name: hackathon-social-playbook-skill
+description: Use this skill when a Solana hackathon project needs a complete social strategy, 4-week content plan, example X posts, AMA strategy and engagement playbook to build maximum social capital from day zero after submission.
+version: 1.0.0
+author: wajid
+tags: [solana, hackathon, social-media, content-strategy, web3]
+---
+
 # Hackathon Social Playbook Skill
 
 ## Description
